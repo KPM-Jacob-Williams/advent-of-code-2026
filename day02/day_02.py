@@ -38,6 +38,10 @@ with open("C:\\Users\\JacobWilliams\\OneDrive - Kingston Process Metallurgy\\Doc
 
 #region ____ Part 1: ____
 total_distance_traveled = 0
+
+initial_waypoint = "r"
+total_distance_traveled += calculate_distance_between_waypoints("r", puzzle_input[0]) #MARK: There's gotta be a better way to do this...?
+
 for i in range(len(puzzle_input) - 1):
     total_distance_traveled += calculate_distance_between_waypoints(puzzle_input[i], puzzle_input[i + 1])
 
