@@ -8,6 +8,7 @@ The purpose of this code is to forcibly refresh myself on best practice use of P
 
 """
 
+from collections import Counter
 
 def calculate_distance_between_waypoints(waypoint_a: str, waypoint_b: str) -> int:    
     waypoints_pattern = ["r", "o", "y", "g", "b", "v"]
@@ -51,4 +52,7 @@ print("\n\tPart 1/2 Puzzle Answer = " + str(part_1_puzzle_answer))
 #endregion
 
 #region ____ Part 2: ____
+programmed_waypoints_by_counts_decending = Counter(puzzle_input)
+
+print(programmed_waypoints_by_counts_decending)
 #endregion
