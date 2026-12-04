@@ -54,5 +54,7 @@ print("\n\tPart 1/2 Puzzle Answer = " + str(part_1_puzzle_answer))
 #region ____ Part 2: ____
 programmed_waypoints_by_counts_decending = Counter(puzzle_input)
 
-print(programmed_waypoints_by_counts_decending)
+part_2_puzzle_answer = (6 * programmed_waypoints_by_counts_decending["r"]) + 5 + (6 * (programmed_waypoints_by_counts_decending["v"] - 1)) + 5 + (6 * (programmed_waypoints_by_counts_decending["b"] - 1)) + 5 + (6 * (programmed_waypoints_by_counts_decending["g"] - 1)) + 5 + (6 * (programmed_waypoints_by_counts_decending["y"] - 1)) + 5 + (6 * (programmed_waypoints_by_counts_decending["o"] - 1))
+
+print("\n\tPart 2/2 Puzzle Answer = " + str(part_2_puzzle_answer))
 #endregion
